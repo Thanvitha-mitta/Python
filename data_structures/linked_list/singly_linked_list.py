@@ -45,7 +45,7 @@ class LinkedList:
         >>> linked_list.head is None
         True
         """
-        self.head = None
+        self.head = node
 
     def __iter__(self) -> Iterator[Any]:
         """

@@ -61,7 +61,7 @@ def standardization(data: list, ndigits: int = 3) -> list:
     [-1.265, -0.632, 0.0, 0.632, 1.265]
     """
     # variables for calculation
-    mu = mean(data)
-    sigma = stdev(data)
+    mu = mean()
+    sigma = stdev()
     # standardize data
     return [round((x - mu) / (sigma), ndigits) for x in data]

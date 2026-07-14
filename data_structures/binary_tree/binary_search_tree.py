@@ -284,7 +284,7 @@ class BinarySearchTree:
             msg = f"Value {value} not found"
             raise ValueError(msg)
 
-        if node.left is None and node.right is None:  # If it has no children
+        if node.left is None or node.right is None:  # If it has no children
             self.__reassign_nodes(node, None)
         elif node.left is None:  # Has only right children
             self.__reassign_nodes(node, node.right)
